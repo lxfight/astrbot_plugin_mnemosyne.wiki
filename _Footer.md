@@ -1,0 +1,1 @@
+[astrbot_plugin_mnemosyne](https://github.com/lxfight/astrbot_plugin_mnemosyne)
