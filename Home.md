@@ -54,22 +54,6 @@ Mnemosyne 是专为 [AstrBot](https://github.com/AstrBotDevs/AstrBot) 设计的�
 
 ## 🎉 最新功能亮点 (v0.4.0)
 
-从 README 中提炼最新版本的核心功能：
-
-*   **🧠 基于时间的自动总结:** 内置计时器，自动检查并总结长时间不活跃的会话，减少手动干预。
-*   **⚙️ 新增配置项:** 允许自定义自动总结的间隔和阈值。
-*   **🛠️ 架构优化:** 重构上下文管理器，提升效率和稳定性。
-
----
-
-## ⚠️ 重要提示：测试版本风险须知
-
-如同 README 中强调的，Mnemosyne 目前仍在**活跃开发和测试阶段**。
-
-*   **数据风险:** 大版本更新可能**存在丢失历史记忆数据的风险**，请务必注意！
-*   **强烈建议:** 在更新插件版本前，**务必备份**你的插件配置文件和 Milvus/Milvus Lite 数据。
-    *   Milvus Lite 数据通常在 `AstrBot/data/mnemosyne_data` 目录下。
-
 > 🛡️ **数据安全箴言:** *"请像保护重要关系一样重视您的数据安全！"*
 
 详细风险说明请参考 [README 中的对应章节](#⚠️-重要提示：测试版本风险须知)。
@@ -110,4 +94,37 @@ Mnemosyne 是专为 [AstrBot](https://github.com/AstrBotDevs/AstrBot) 设计的�
 
 ---
 
-*本 Wiki 正在持续建设中。如果你发现任何错误或有任何建议，欢迎通过 Issue 或 QQ 群告知我们！*
+*本 Wiki 正在持续建设中。如果你发现任何错误或有任何建议，欢迎通过 Issue 或 QQ 群告知我们！*## 📚 Wiki 内容索引
+
+这里列出了 Mnemosyne Wiki 的主要板块，方便你快速找到所需信息：
+
+### 🚀 入门指南
+*   **[快速入门](https://github.com/lxfight/astrbot_plugin_mnemosyne/wiki/%E5%A6%82%E4%BD%95%E6%AD%A3%E7%A1%AE%E4%B8%94%E5%BF%AB%E9%80%9F%E7%9A%84%E9%A3%9F%E7%94%A8%E6%9C%AC%E6%8F%92%E4%BB%B6)**：从零开始安装和运行插件
+*   **[Windows 部署指南](https://github.com/lxfight/astrbot_plugin_mnemosyne/wiki/Windows-部署指南)** ⭐NEW：Windows 用户专属详细教程
+*   **[QUICKSTART.md](https://github.com/lxfight/astrbot_plugin_mnemosyne/blob/main/QUICKSTART.md)**：5分钟快速部署指南
+
+### 📖 使用手册
+*   **[命令参考](https://github.com/lxfight/astrbot_plugin_mnemosyne/wiki/命令参考)**：完整的命令列表及用法说明
+*   **[常见问题FAQ](https://github.com/lxfight/astrbot_plugin_mnemosyne/wiki/常见问题FAQ)** ⭐NEW：常见问题解答和故障排查
+
+### 🔧 高级配置
+*   **[配置指南](链接到配置文件的Wiki页面)** (计划中)：详细的配置参数说明
+*   **[核心概念与工作原理](链接到讲解原理的Wiki页面)** (计划中)：深入了解记忆系统架构
+
+### 📦 部署方式
+*   **[使用 Milvus Lite (推荐新手)](https://github.com/lxfight/astrbot_plugin_mnemosyne/wiki/Windows-部署指南#方案一milvus-lite-快速部署)**：轻量级、易于配置
+*   **[独立部署 Milvus](https://github.com/lxfight/astrbot_plugin_mnemosyne/wiki/Windows-部署指南#方案二docker-部署-milvus)**：适用于生产环境
+
+### 🔄 其他资源
+*   **[更新日志](https://github.com/lxfight/astrbot_plugin_mnemosyne/releases)**：各版本的新功能和修复
+*   **[贡献指南](https://github.com/lxfight/astrbot_plugin_mnemosyne/blob/main/CONTRIBUTING.md)** (计划中)：参与项目开发
+
+---
+
+## 🎉 最新功能亮点 (v2.0.16)
+
+*   **🐛 依赖修复:** 修复 Milvus Lite 依赖问题，开箱即用
+*   **🔧 版本兼容:** 解决与 AstrBot 的 openai 版本冲突  
+*   **⚙️ 人格回退:** 新增配置项支持默认人格回退
+*   **📖 文档完善:** 新增 Windows 完整部署教程和 FAQ
+
